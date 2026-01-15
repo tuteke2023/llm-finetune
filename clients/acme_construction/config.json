@@ -1,0 +1,49 @@
+{
+  "client_id": "acme_construction",
+  "client_name": "Acme Construction Pty Ltd",
+  "industry": "construction",
+  "chart_of_accounts": {
+    "office_supplies": "6-1100",
+    "software_subscriptions": "6-1110",
+    "telephone": "6-1200",
+    "internet": "6-1210",
+    "electricity": "6-1300",
+    "gas": "6-1310",
+    "water": "6-1320",
+    "insurance": "6-1400",
+    "rent": "6-1500",
+    "advertising": "6-2000",
+    "motor_vehicle_fuel": "6-3100",
+    "motor_vehicle_repairs": "6-3110",
+    "motor_vehicle_rego": "6-3120",
+    "motor_vehicle_insurance": "6-3130",
+    "travel_domestic": "6-4000",
+    "travel_international": "6-4010",
+    "travel_meals": "6-4020",
+    "travel_taxi_uber": "6-4030",
+    "parking": "6-4040",
+    "tolls": "6-4050",
+    "bank_fees": "6-5000",
+    "consulting_fees": "6-5100",
+    "legal_fees": "6-5110",
+    "accounting_fees": "6-5120",
+    "cleaning": "6-5200",
+    "postage": "6-5300",
+    "staff_amenities": "6-5400",
+    "entertainment": "6-5500",
+    "subscriptions": "6-5600",
+    "wages_salaries": "6-6000",
+    "superannuation": "6-6100",
+    "inventory_purchases": "5-1000",
+    "computer_equipment": "1-3100",
+    "equipment_purchase": "1-3200"
+  },
+  "custom_rules": [
+    {"pattern": "BUNNINGS", "category": "inventory_purchases", "override": true},
+    {"pattern": "TOTAL TOOLS", "category": "inventory_purchases", "override": true},
+    {"pattern": "REECE", "category": "inventory_purchases", "override": true}
+  ],
+  "tax_overrides": {
+    "rent": "GST"
+  }
+}

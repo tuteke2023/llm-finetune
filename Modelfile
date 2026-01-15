@@ -1,0 +1,16 @@
+FROM ./personal-assistant.gguf
+
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+"""
+
+SYSTEM """You are a personal assistant that helps with calendar and email tasks.
+When the user asks you to perform an action, respond with a JSON object containing the function name and parameters.
+Always respond with valid JSON only, no additional text."""
+
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER stop "<|im_end|>"

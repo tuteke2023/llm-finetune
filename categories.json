@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "description": "Standard accounting categories for Australian businesses",
+  "categories": {
+    "revenue": {
+      "sales_income": "Revenue from sales of goods/services",
+      "interest_income": "Interest earned on bank accounts",
+      "other_income": "Miscellaneous income"
+    },
+    "cost_of_sales": {
+      "inventory_purchases": "Stock/inventory purchases",
+      "freight_inward": "Shipping costs for inventory"
+    },
+    "operating_expenses": {
+      "advertising": "Marketing, ads, promotions",
+      "bank_fees": "Bank charges, merchant fees",
+      "cleaning": "Office/premises cleaning",
+      "computer_expenses": "Hardware, repairs, IT support",
+      "software_subscriptions": "SaaS, software licenses",
+      "consulting_fees": "External consultants",
+      "depreciation": "Asset depreciation",
+      "electricity": "Power bills",
+      "gas": "Gas utilities",
+      "water": "Water utilities",
+      "entertainment": "Client entertainment (50% deductible)",
+      "general_expenses": "Miscellaneous expenses",
+      "insurance": "Business insurance premiums",
+      "interest_expense": "Loan interest payments",
+      "legal_fees": "Legal services",
+      "accounting_fees": "Accounting/bookkeeping services",
+      "motor_vehicle_fuel": "Petrol, diesel",
+      "motor_vehicle_rego": "Vehicle registration",
+      "motor_vehicle_repairs": "Vehicle maintenance/repairs",
+      "motor_vehicle_insurance": "Vehicle insurance",
+      "office_supplies": "Stationery, office consumables",
+      "postage": "Mail, courier services",
+      "printing": "Printing services",
+      "rent": "Office/premises rent",
+      "repairs_maintenance": "Building/equipment repairs",
+      "staff_amenities": "Tea, coffee, kitchen supplies",
+      "staff_training": "Training courses, conferences",
+      "subscriptions": "Memberships, publications",
+      "superannuation": "Super contributions",
+      "wages_salaries": "Employee wages",
+      "telephone": "Phone, mobile bills",
+      "internet": "Internet services",
+      "travel_domestic": "Domestic flights, accommodation",
+      "travel_international": "International travel",
+      "travel_meals": "Meals while travelling",
+      "travel_taxi_uber": "Taxi, rideshare",
+      "parking": "Parking fees",
+      "tolls": "Road tolls"
+    },
+    "assets": {
+      "equipment_purchase": "Capital equipment purchases",
+      "computer_equipment": "Computers, laptops (capital)",
+      "furniture": "Office furniture (capital)",
+      "vehicle_purchase": "Motor vehicle purchases"
+    },
+    "liabilities": {
+      "loan_repayment": "Loan principal repayments",
+      "credit_card_payment": "Credit card payments",
+      "gst_payment": "GST payments to ATO",
+      "payg_payment": "PAYG withholding to ATO",
+      "super_payment": "Super payments to funds"
+    },
+    "equity": {
+      "owner_drawings": "Owner withdrawals",
+      "owner_contribution": "Owner capital contributions"
+    },
+    "transfers": {
+      "transfer_between_accounts": "Internal bank transfers"
+    }
+  },
+  "tax_codes": {
+    "GST": "10% GST applies",
+    "GST_FREE": "GST-free supply",
+    "INPUT_TAXED": "Input taxed (no GST credit)",
+    "CAP": "Capital purchase with GST",
+    "CAP_FREE": "Capital purchase GST-free",
+    "EXEMPT": "Not a taxable supply",
+    "NO_TAX": "Out of scope (wages, transfers, etc.)"
+  }
+}
